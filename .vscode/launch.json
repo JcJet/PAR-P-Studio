@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "PAR-P Studio",
+      "type": "clr",
+      "request": "launch",
+      "preLaunchTask": "PAR-P Studio: build",
+      "program": "${workspaceFolder}/PAR-P Studio/bin/x64/Debug/net48/PAR-P Studio.exe",
+      "cwd": "${workspaceFolder}/PAR-P Studio/bin/x64/Debug/net48",
+      "console": "internalConsole"
+    }
+  ]
+}

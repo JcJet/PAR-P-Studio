@@ -38,7 +38,6 @@ namespace PAR_P_Studio
         static public Shuffle CurrentShuffle;
         static public string Question = "";
         static public int UserSeed = 0;
-        static public string ProgramDir = "";
         static public string Comment;
         public static string[] CommandLineParams = Environment.GetCommandLineArgs();
         static public DateTime ProgramEnter;
@@ -66,19 +65,7 @@ namespace PAR_P_Studio
         //от этого отталкиваются операции работы с файлами.
         public static string GetProgramDir()
         {
-            if (ProgramDir == "")
-            {
-                ProgramDir = Environment.GetCommandLineArgs()[0];
-                while (true)
-                {
-                    ProgramDir = ProgramDir.Remove(ProgramDir.Length - 1, 1);
-                    if (ProgramDir[ProgramDir.Length - 1] == '\\')
-                        break;
-                }
-                return ProgramDir;
-            }
-            else
-                return ProgramDir;
+            return AppDomain.CurrentDomain.BaseDirectory;
         }
    
     }

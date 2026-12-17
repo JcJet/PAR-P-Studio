@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Collections;
+using System.IO;
 using System.Linq;
 using System.Windows.Forms;
 using PAR_P_Studio.ProjectClasses;
@@ -15,6 +16,8 @@ namespace PAR_P_Studio
         [STAThread]
         static void Main(string[] args)
         {
+            Directory.SetCurrentDirectory(StaticParams.GetProgramDir());
+
             StaticParams.Users = new List<User>();
             StaticParams.Decks = new List<Deck>();
             StaticParams.Layouts = new List<LayoutType>();
